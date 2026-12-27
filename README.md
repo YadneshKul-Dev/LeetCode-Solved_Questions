@@ -15,4 +15,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0007-reverse-integer/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/2236-root-equals-sum-of-children/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/2236-root-equals-sum-of-children/) | Easy |
 <!---LeetCode Topics End-->
