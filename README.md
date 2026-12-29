@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0009-palindrome-number/) | Easy |
+| [0412-fizz-buzz](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,4 +39,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
