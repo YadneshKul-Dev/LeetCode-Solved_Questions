@@ -12,12 +12,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0001-two-sum/) | Easy |
+| [0012-integer-to-roman](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0012-integer-to-roman/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0009-palindrome-number/) | Easy |
+| [0012-integer-to-roman](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0012-integer-to-roman/) | Medium |
 | [0412-fizz-buzz](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -44,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0012-integer-to-roman/) | Medium |
 | [0412-fizz-buzz](https://github.com/YadneshKul-Dev/LeetCode-Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
